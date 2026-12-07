@@ -61,6 +61,24 @@ For $k=1$ the expanded predictions are $7/8$ and $(2+\sqrt{2})/4$, a gap of abou
 
 This design can test the fixed rational weights. Increasing an unrestricted denominator can approximate any finite menu of binary probabilities to arbitrary precision. The algebraic model and standard QM tie exactly here, even with unlimited trials. To separate those two would require an additional physically specified operation or readout for which the models give distinct, resolvable predictions. No data have been collected for this proposal.
 
+## Checked extension to the phase-access proposal
+
+Allow a context to append the same number of extra $T$ gates to either preparation
+before readout. With basis readout alone, all eight preparations give the same bit law.
+With the final $H$ alone, five distinct probabilities occur. With a choice of suffix
+and the final $H$, every pair can be separated. Both the rational and algebraic
+models recover this same eight-element cycle. Standard QM realizes the algebraic
+predictions exactly on this menu. The [Bend proof and exact readout check](../formal/bend2-phase-access/README.md)
+give the distinguishing contexts and the link to the Born probabilities.
+
+A stronger requirement concerns the weights themselves. Write $c_k=2p_k-1$.
+The ideal Born law gives $c_k^2+c_{k+2}^2=1$ at every setting. The eight-ticket
+model predicts $9/8$ at $k=1$. More generally, imposing both this unit sum and
+$c_1^2=c_3^2$ exactly forces $c_1^2=1/2$, which has no rational solution for
+$c_1$. These two constraints are additional assumptions on the readout. The
+composition rule $T^8=I$ alone admits both models. This is a conditional
+mathematical result. The finite-shot experiment above remains open.
+
 ## Ontological claims
 
 An observer could reject a particular prediction or identify an equivalence class under the stated access. Deciding that the world itself is rational, algebraic or a completed continuum requires an additional physical argument. Neither a finite graph spectrum, a fitted ruler ratio nor a circuit frequency identifies an underlying number system.

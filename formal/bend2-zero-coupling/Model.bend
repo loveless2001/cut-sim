@@ -79,12 +79,12 @@ def flip_then_read() -> Instrument:
 # outcome, allowing adaptive preparation, controls, and readout.
 
 type Procedure is Data:
-  Done{}
+  StopProcedure{}
   Ask{instrument: Instrument, on_zero: Procedure, on_one: Procedure}
 
 def valid_procedure(p: Procedure) -> Bool:
   match p:
-    case Done{}:
+    case StopProcedure{}:
       True{}
     case Ask{instrument, on_zero, on_one}:
       Bool.and(valid_instrument(instrument),
@@ -100,7 +100,7 @@ type TranscriptTree is Data:
 # Branch states retain their unnormalized weights across adaptive steps.
 def run_r(p: Procedure, +state: RView, +scale: Nat) -> TranscriptTree:
   match p:
-    case Done{}:
+    case StopProcedure{}:
       match state:
         case RView{w0, w1}:
           End{Nat.add(w0, w1), scale}
@@ -117,5 +117,5 @@ def run_from_joint(p: Procedure, j: Joint, base_denom: Nat) -> TranscriptTree:
 
 def adaptive_example() -> Procedure:
   Ask{read_bit(),
-      Ask{flip_then_read(), Done{}, Done{}},
-      Ask{read_bit(), Done{}, Done{}}}
+      Ask{flip_then_read(), StopProcedure{}, StopProcedure{}},
+      Ask{read_bit(), StopProcedure{}, StopProcedure{}}}

@@ -18,13 +18,18 @@ The [Operational Structural Reconstruction research module](docs/operational-str
 asks which numerical distinctions an observer can test as access expands. It connects
 the ruler and orientation results to a proposed three-model interference test.
 
-## Bend 2 formal slice
+## Bend 2 proofs
 
 [`formal/bend2-zero-coupling/`](formal/bend2-zero-coupling/README.md) contains a
 checked proof of access-scoped transcript equivalence in a finite classical
 zero-coupling model, including adaptive R-only procedures. It records the
 assumptions and the boundary to the quantum simulation. From that directory,
-`bend PROOF.bend` checks the laws with Bend 2.0.16.
+`bend PROOF.bend --verdict` checks the laws with Bend 2.0.40.
+
+The [phase-access proof](formal/bend2-phase-access/README.md) checks how a coherent
+analyzer and a common suffix of phase gates separate all eight preparations. The
+rational and algebraic models induce the same eight classes but predict different
+probabilities for odd phases.
 
 The first simulation tests one falsifiable claim from the quantum realization in "the
 Cut spec" (Prop 7.1): *an observer

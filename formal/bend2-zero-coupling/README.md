@@ -8,8 +8,8 @@ prove the fermionic TFD construction or its Python implementation.
 Run the gate from this directory:
 
 ```bash
-bend --version                 # checked with Bend 2.0.16
-bend PROOF.bend                # All terms check.
+bend version                   # Bend 2.0.40
+bend PROOF.bend --verdict       # ALL PROOFS CHECK
 ```
 
 `Model.bend` defines a joint two-bit L/R distribution using exact natural-number
