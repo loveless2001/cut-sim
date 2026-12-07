@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Operational Structural Reconstruction — The Cut</title>
+<link rel="stylesheet" href="assets/cut-theme.css">
+</head>
+<body>
+<main class="wrap">
+<h1>Operational Structural Reconstruction</h1>
+<p>Which features of a preparation can an observer recover by composing operations
+and comparing detector records? Eight phase preparations give a case where the
+answer changes as the observer gains a new readout.</p>
+
+<h2>What the detector can distinguish</h2>
+<p>Prepare a qubit in |0⟩, apply a Hadamard gate <i>H</i>, then apply the phase gate
+<i>T</i> between zero and seven times. The number of steps labels the preparation
+<i>k</i>. The controller knows which gates it applied. The detector records one bit.
+Two preparations belong to the same class when every allowed measurement gives
+the same bit probabilities for both.</p>
+<div class="tablebox"><table>
+<thead><tr><th scope="col">Allowed measurement</th><th scope="col">Classes</th><th scope="col">What changes</th></tr></thead>
+<tbody>
+<tr><td>Computational-basis readout</td><td>1</td><td>Every phase gives zero with probability ½, even after extra <i>T</i> gates.</td></tr>
+<tr><td>A final <i>H</i> before readout</td><td>5</td><td>Phases 1 and 7 give the same probability, as do 2 and 6, and 3 and 5.</td></tr>
+<tr><td>A choice of extra <i>T</i> gates before the final <i>H</i></td><td>8</td><td>Each phase has a unique suffix of zero through seven steps that makes the zero outcome certain.</td></tr>
+</tbody></table></div>
+<p>For example, append one <i>T</i> to phase 1 and to phase 7. The resulting labels
+are 2 and 0. With the final <i>H</i>, the probabilities of zero become ½ and 1.
+The distinction concerns the distributions across trials. Either preparation can
+produce a zero on a single trial.</p>
+
+<h2>When does the square root enter?</h2>
+<p>The finite rational model uses eight tickets per readout. For phases 0 through
+7 its counts for outcome zero are 8, 7, 4, 1, 0, 1, 4 and 7. It recovers all
+eight classes. At phase 1 the three candidate models give these predictions.</p>
+<div class="tablebox"><table>
+<thead><tr><th scope="col">Model</th><th scope="col">Probability of zero after HTH</th></tr></thead>
+<tbody>
+<tr><td>Eight rational tickets</td><td>7/8 = 0.875</td></tr>
+<tr><td>Exact algebraic gates in ℚ(<i>i</i>, √2)</td><td>(2 + √2)/4 ≈ 0.85355</td></tr>
+<tr><td>Standard quantum mechanics</td><td>(2 + √2)/4 ≈ 0.85355</td></tr>
+</tbody></table></div>
+<p>Write <i>c</i><sub>k</sub> = 2<i>p</i><sub>k</sub> − 1. The ideal Born readout
+gives <i>c</i><sub>k</sub>² + <i>c</i><sub>k+2</sub>² = 1 for each pair a quarter
+turn apart. At phases 1 and 3 the ticket model gives 9/8 for this sum.
+Requiring both a unit sum and equal squared biases at these phases forces
+<i>c</i><sub>1</sub>² = ½. Those readout conditions require an irrational bias.
+The eight-step cycle alone admits rational weights.</p>
+
+<h2>From records to a numerical model</h2>
+<p>Start with distinguishable records, compose compatible operations, then group
+procedures that remain equivalent in every admissible context. An invariant is a
+property shared across each such class. Numerical representations encode these
+relations. Completing a number system requires a further choice of which limits
+to include. For example, the integer adjacency matrix of a three-vertex path has
+eigenvalues 0 and ±√2. Adjoining √2 already represents its spectrum exactly.</p>
+<p>In the lattice simulation, the ratio of the endogenous rod widths approaches
+√(J<sub>x</sub>/J<sub>y</sub>), and the fastest front still reveals the axis. In
+the orientation study, the normal readout responds approximately as <i>g</i>²,
+while access to a shared phase reference gives a pair readout approximately
+linear in <i>g</i> on the tested grid.
+<a href="ruler-cancellation-verdict-lab.html">Ruler results</a> ·
+<a href="followup-study.html">Pair-reference results</a></p>
+
+<h2>Proof and proposed experiment</h2>
+<p>Bend 2.0.40 checks the eight-step identity, composition of finite phase words,
+equivalence under restricted access and separation under expanded access.
+An independent calculation checks 32 binary laws across two encoded models, two
+readouts and eight phases. Standard quantum mechanics gives the algebraic table
+through the ideal gates and the Born rule.
+<a href="https://github.com/loveless2001/cut-sim/tree/87eddcc3da1642b8a97a5b6e95ca58e270b527f6/formal/bend2-phase-access">Proofs and reproduction commands</a></p>
+<p>The proposed experiment would compare held-out detector counts with those
+predictions at calibrated settings. It assumes fresh preparations, a coherent
+analyzer and bounded measurement errors. No shots have been collected for this
+proposal. Its ideal HTH calculation gives no refutation of Palmer and does not
+establish which number system nature realizes.
+<a href="https://github.com/loveless2001/cut-sim/blob/87eddcc3da1642b8a97a5b6e95ca58e270b527f6/docs/operational-structural-reconstruction.md">Research module and experimental decision rule</a></p>
+</main>
+<script src="assets/site-nav.js" data-page="reconstruction"></script>
+</body>
+</html>
