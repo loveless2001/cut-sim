@@ -14,6 +14,10 @@ not a new definition of time, a uniquely minimal axiom system, or evidence that
 operational fit uniquely fixes ontology. For a first reading, start with the operational
 core, then the working spec, then the two experiment write-ups. Causal accessibility supplies model-relative reachability; calibrated clocks supply duration. Entropy and “forgetting” are candidate models of arrow and record asymmetry, not the foundational ordering primitive.
 
+The [Operational Structural Reconstruction research module](docs/operational-structural-reconstruction.md)
+asks which numerical distinctions an observer can test as access expands. It connects
+the ruler and orientation results to a proposed three-model interference test.
+
 ## Bend 2 formal slice
 
 [`formal/bend2-zero-coupling/`](formal/bend2-zero-coupling/README.md) contains a

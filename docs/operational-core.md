@@ -369,6 +369,10 @@ cut selection, the arrow, or intersubjectivity.
 
 ## 11. Future work, not a deliverable of this revision
 
+The companion [Operational Structural Reconstruction](operational-structural-reconstruction.md)
+applies OC-A1–A4 and OC-R1–R3 to equivalence under admissible contexts, numerical
+representations, and a proposed interference test with expanded measurement access.
+
 Possible later work includes enlarging operational procedure classes, studying how
 different realizations induce the same access, and designing explicit tests that
 separate causal order, entropic orientation, and calibrated duration. A possible
