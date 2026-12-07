@@ -4,6 +4,7 @@
   const links = [
     ["index", "index.html", "Overview"],
     ["operational", "operational-core.html", "Operational Core"],
+    ["reconstruction", "operational-structural-reconstruction.html", "Structural Reconstruction"],
     ["game", "the-cut-game.html", "Interactive Guide"],
     ["framework", "framework-explorer.html", "Framework Explorer"],
     ["time", "time-as-forgetting-lab.html", "Entropy Lab"],
